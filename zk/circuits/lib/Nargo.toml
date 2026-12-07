@@ -1,0 +1,8 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "rooq_zk"
+type = "lib"
+compiler_version = "=1.0.0"
+
+[dependencies]
+poseidon = { path = "../../vendor/poseidon" }

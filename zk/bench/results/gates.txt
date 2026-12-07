@@ -1,0 +1,4 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+transfer         "circuit_size": 13781
+perp_open         "circuit_size": 149841
+agg2         "circuit_size": 1470299
